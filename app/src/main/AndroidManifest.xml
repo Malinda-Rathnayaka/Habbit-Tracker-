@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.habbittracker_03">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HabbitTracker_03">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".onboard_screen_1"
+            android:exported="false" />
+        <activity
+            android:name=".onboard_screen2"
+            android:exported="false" />
+        <activity
+            android:name=".onboard_screen3"
+            android:exported="false" />
+
+        <activity
+            android:name=".login_page"
+            android:exported="false" />
+        <activity
+            android:name=".signup_page"
+            android:exported="false" />
+
+        <activity
+            android:name=".HomeNewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile"
+            android:exported="false" />
+        <activity
+            android:name=".process"
+            android:exported="false" />
+
+        <activity
+            android:name=".self_affirmation"
+            android:exported="false"
+            android:label="Self Affirmation Tool" />
+
+        <activity
+            android:name=".bottom_nav_menu"
+            android:exported="false" />
+        <activity
+            android:name=".home"
+            android:exported="false" />
+        <activity
+            android:name=".feeling_page"
+            android:exported="false" />
+        <activity
+            android:name=".feeling_history"
+            android:exported="false" />
+        <activity
+            android:name=".MoodChartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TaskAnalysisActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Profile_cus"
+            android:exported="false" />
+        <activity
+            android:name=".profile_settings"
+            android:exported="false" />
+        <activity
+            android:name=".Notifications"
+            android:exported="false" />
+        <activity
+            android:name=".HydrationReminderActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AddEditTaskActivity"
+            android:exported="false"
+            android:label="Add/Edit Task"
+            android:parentActivityName=".HomeNewActivity"
+            android:theme="@style/Theme.HabbitTracker_03" />
+
+        <receiver
+            android:name=".HydrationReminderReceiver"
+            android:exported="false" />
+
+        <receiver android:name=".HabitWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider"
+                android:resource="@xml/habit_widget_info" />
+        </receiver>
+
+    </application>
+
+</manifest>

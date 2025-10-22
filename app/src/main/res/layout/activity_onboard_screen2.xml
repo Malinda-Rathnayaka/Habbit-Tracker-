@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".onboard_screen2">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_image_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.60" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_title_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.62" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_body_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.72" />
+
+    <LinearLayout
+        android:id="@+id/imageContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/guideline_image_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/h2" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/titleContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/guideline_title_top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💧 Build Healthy Habits"
+            android:textColor="#107BCE"
+            android:textSize="24sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bodyContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/guideline_body_top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/textView14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track daily wellness goals like drinking water, meditating, or walking — and watch your progress bloom. "
+            android:textColor="#2196F3"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="34dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btn1onScreen2"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="80dp"
+            android:backgroundTint="@android:color/transparent"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            app:strokeColor="#2196F3"
+            app:strokeWidth="3dp" />
+
+        <Button
+            android:id="@+id/btn2onScreen2"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="20dp"
+            android:backgroundTint="#2196F3"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp" />
+
+        <Button
+            android:id="@+id/btn3onScreen1"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="20dp"
+            android:backgroundTint="@android:color/transparent"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            app:strokeColor="#2196F3"
+            app:strokeWidth="3dp" />
+
+        <Button
+            android:id="@+id/btnOnscreen1Skip"
+            android:layout_width="80dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="18dp"
+            android:backgroundTint="#2196F3"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            android:text="Skip" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

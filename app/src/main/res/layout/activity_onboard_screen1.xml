@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#2196F3"
+    android:backgroundTintMode="multiply"
+    tools:context=".onboard_screen_1">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_image_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.65" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_title_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.67" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_body_top"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.75" />
+
+    <LinearLayout
+        android:id="@+id/imageContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/guideline_image_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/j2" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/titleContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/guideline_title_top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/textView8"
+            style="@style/Widget.Material3.MaterialTimePicker.Display.HelperText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="none"
+            android:fontFamily="serif"
+            android:text="🌞 Welcome to Zenify!"
+            android:textColor="#0A76C8"
+            android:textSize="24sp"
+            app:autoSizeTextType="none" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bodyContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="@id/guideline_body_top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start your journey toward a calmer, healthier, and happier you one habit at a time"
+            android:textColor="#2196F3"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="34dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btn1onScreen1"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="80dp"
+            android:backgroundTint="#2196F3"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp" />
+
+        <Button
+            android:id="@+id/btn2onScreen1"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="20dp"
+            android:backgroundTint="@android:color/transparent"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            app:strokeColor="#2196F3"
+            app:strokeWidth="3dp" />
+
+        <Button
+            android:id="@+id/btn3onScreen1"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="20dp"
+            android:backgroundTint="@android:color/transparent"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            app:strokeColor="#2196F3"
+            app:strokeWidth="3dp" />
+
+        <Button
+            android:id="@+id/btnOnscreen1Skip"
+            android:layout_width="80dp"
+            android:layout_height="46dp"
+            android:layout_marginStart="18dp"
+            android:backgroundTint="#2196F3"
+            android:paddingLeft="1dp"
+            android:paddingRight="1dp"
+            android:text="Skip" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

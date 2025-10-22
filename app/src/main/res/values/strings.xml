@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Habbit Tracker_03</string>
+    <string name="splash_screen" />
+    <string name="splash_screen1">Habbit Tracker_03</string>
+    <string name="All" />
+    <string name="bmi_result">BMI: N/A (Calculated: %1$.2f)</string>
+</resources>
